@@ -125,4 +125,4 @@ while True:
         else:
             print('Opção incorreta!')
     except ValueError:
-        print('De prefrência, digite um número inteiro!')
+        print('De preferência, digite um número inteiro!')
